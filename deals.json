@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28",
-  "source": "aihot.news/free-tokens（2026-11-28 抓取核对）+ 自核条目",
+  "updated": "2026-11-29",
+  "source": "aihot.news/free-tokens（2026-11-29 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -25,25 +25,16 @@
       "kind": "signin",
       "reward": "每天签到领 100 积分",
       "note": "仅电脑端、产品内用；Seed-Evolving 仅会员。",
-      "url": "https://www.trae.cn/",
-      "endsAt": "",
-      "usage": "app"
-    },
-    {
-      "name": "讯飞 AStudio",
-      "kind": "signin",
-      "reward": "体验版每天登录领 100 积分",
-      "note": "仅电脑端（Mac 需苹果芯片），产品内用。",
-      "url": "https://agent.xfyun.cn/",
+      "url": "https://docs.trae.cn/ide_plans-and-billing",
       "endsAt": "",
       "usage": "app"
     },
     {
       "name": "ACE Music",
       "kind": "signin",
-      "reward": "每天 20 积分，最多生成 10 首歌",
+      "reward": "每天可生成 4 首歌",
       "note": "v1 系列不可下载、限非商用。",
-      "url": "https://acemusic.ai/pricing/",
+      "url": "https://acemusic.ai/zh/pricing/",
       "endsAt": "",
       "usage": "app"
     },
@@ -52,14 +43,14 @@
       "kind": "signin",
       "reward": "免费版每日登录送 50 积分",
       "note": "限时活动；客户端或微信小程序登录领，当日有效，产品内用。",
-      "url": "https://activity.huaweicloud.com/officeace.html",
+      "url": "https://activity.huaweicloud.com/officeace.html#section-3",
       "endsAt": "",
       "usage": "app"
     },
     {
       "name": "华为云码道",
       "kind": "signin",
-      "reward": "每日签到领 100 积分",
+      "reward": "每天签到领 50 积分",
       "note": "个人体验版，需每日手动领，产品内用。",
       "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
       "endsAt": "2026-12-31",
@@ -107,6 +98,15 @@
       "reward": "每天登录领 100 积分",
       "note": "海绵音乐内 Music 5.3 写歌、生成与改编；登录自动发放。",
       "url": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/music/credit_terms.html",
+      "endsAt": "",
+      "usage": "app"
+    },
+    {
+      "name": "PhanthyWork 每日签到",
+      "kind": "signin",
+      "reward": "每天签到领 300 积分",
+      "note": "桌面客户端联网自动签到，每天一次；GLM-5.4、Kimi K3、DeepSeek V4.1 Flash 1017，产品内用。",
+      "url": "https://code.phanthy.com/work/daily",
       "endsAt": "",
       "usage": "app"
     },
@@ -169,7 +169,7 @@
       "kind": "daily",
       "reward": "每天免费 1 万 Neurons",
       "note": "免费计划超额即停；覆盖 Qwen/GPT-OSS/Gemma/Llama 等部分模型。",
-      "url": "https://developers.cloudflare.com/workers-ai/",
+      "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "endsAt": "",
       "usage": "api"
     },
@@ -196,7 +196,7 @@
       "kind": "daily",
       "reward": "OCR/语音/向量/生图一批模型免费调用",
       "note": "定价页标免费的那些（PaddleOCR-VL、BGE、Kolors、SenseVoice 等），不含 Pro 版。",
-      "url": "https://cloud.siliconflow.cn/",
+      "url": "https://www.siliconflow.cn/pricing",
       "endsAt": "",
       "usage": "api"
     },
@@ -268,7 +268,7 @@
       "kind": "monthly",
       "reward": "每月 1 日送 ¥10 抵扣券",
       "note": "百灵开放平台所有模型按实付抵扣；月中升级不补发。",
-      "url": "https://developer.ant-ling.com/",
+      "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
       "endsAt": "",
       "usage": "api"
     },
@@ -295,7 +295,7 @@
       "kind": "monthly",
       "reward": "每月 $5 模型调用额度（≈¥33）",
       "note": "注册满一个月+真人认证；免费发放有限额。",
-      "url": "https://console.nace.ai/",
+      "url": "https://console.nace.ai/docs/drex/reference/pricing",
       "endsAt": "",
       "usage": "api"
     },
@@ -313,7 +313,7 @@
       "kind": "monthly",
       "reward": "每月 50 万 Token",
       "note": "仅限技术验证，账号共享额度。",
-      "url": "https://pages.edgeone.ai/",
+      "url": "https://pages.edgeone.ai/zh/document/limits-and-quotas",
       "endsAt": "",
       "usage": "app"
     },
@@ -403,7 +403,7 @@
       "kind": "newuser",
       "reward": "新用户 5 天体验，每天 800 万 Token",
       "note": "GLM-5.3 每天 300 万 + Flash 每天 500 万，各算各的；仅电脑端。",
-      "url": "https://zcode.z.ai/",
+      "url": "https://zcode.z.ai/cn/docs/configuration",
       "endsAt": "",
       "usage": "app"
     },
@@ -430,7 +430,7 @@
       "kind": "newuser",
       "reward": "新人 $5 额度（≈¥33）",
       "note": "真人认证，可免绑卡。",
-      "url": "https://console.nace.ai/",
+      "url": "https://console.nace.ai/docs/drex/reference/pricing",
       "endsAt": "",
       "usage": "api"
     },
@@ -439,7 +439,7 @@
       "kind": "newuser",
       "reward": "14 天试用领 $5 额度",
       "note": "试用期仅部分托管模型。",
-      "url": "https://zed.dev/",
+      "url": "https://zed.dev/docs/account/plans-and-pricing",
       "endsAt": "",
       "usage": "app"
     },
@@ -457,7 +457,7 @@
       "kind": "newuser",
       "reward": "新用户 30 天免费体验",
       "note": "非 Pro 模型，不含生视频；不是 API 余额。",
-      "url": "https://www.doubao.com/",
+      "url": "https://www.sina.cn/news/detail/5360778855319190.html",
       "endsAt": "",
       "usage": "app"
     },
@@ -543,6 +543,24 @@
       "usage": "api"
     },
     {
+      "name": "Hanzo AI",
+      "kind": "newuser",
+      "reward": "新用户送 $5 模型调用额度（≈¥33）",
+      "note": "新账号自动领试用余额；调用时账户需保有至少 $1 余额，领取后 30 天有效。",
+      "url": "https://zen.hanzo.ai/docs/api/pricing",
+      "endsAt": "",
+      "usage": "api"
+    },
+    {
+      "name": "PhanthyWork 新用户",
+      "kind": "newuser",
+      "reward": "新用户领 3000 积分",
+      "note": "大陆手机号注册并短信验证，体验积分自动到账；体验期 30 天，产品内用。",
+      "url": "https://code.phanthy.com/token-plan",
+      "endsAt": "",
+      "usage": "app"
+    },
+    {
       "name": "火山引擎 11.11 AI 智选",
       "kind": "activity",
       "reward": "活动称共 2500 万 tokens 可领：实名后每模型每天再送 200 万刷新",
@@ -556,7 +574,7 @@
       "kind": "activity",
       "reward": "本周登录领 1 万积分",
       "note": "每账号一次、要实名、产品内用；不抵扣自接 API 费用。",
-      "url": "https://autoclaw.zhipuai.cn/",
+      "url": "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
       "endsAt": "2026-11-29",
       "usage": "app"
     },
@@ -583,7 +601,7 @@
       "kind": "activity",
       "reward": "限时免费多款模型",
       "note": "Hy4 flash、LongCat 2.5、DeepSeek V4.1 Flash、MiMo、Big Pickle 等，仅 OpenCode 内用；LongCat 日限 100 次。",
-      "url": "https://opencode.ai/",
+      "url": "https://opencode.ai/docs/console/models/",
       "endsAt": "",
       "usage": "app"
     },
@@ -592,7 +610,7 @@
       "kind": "activity",
       "reward": "Hy4 flash 限时免费",
       "note": "仅 WorkBuddy 内，不含 TokenHub 接口。",
-      "url": "https://www.workbuddy.cn/",
+      "url": "https://hunyuan.tencent.com/research/100145?langVersion=zh",
       "endsAt": "2026-11-30",
       "usage": "app"
     },
