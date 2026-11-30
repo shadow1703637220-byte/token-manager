@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "source": "aihot.news/free-tokens（2026-11-29 抓取核对）+ 自核条目",
+  "updated": "2026-11-30",
+  "source": "aihot.news/free-tokens（2026-11-30 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -35,15 +35,6 @@
       "reward": "每天可生成 4 首歌",
       "note": "v1 系列不可下载、限非商用。",
       "url": "https://acemusic.ai/zh/pricing/",
-      "endsAt": "",
-      "usage": "app"
-    },
-    {
-      "name": "华为果办 OfficeAce",
-      "kind": "signin",
-      "reward": "免费版每日登录送 50 积分",
-      "note": "限时活动；客户端或微信小程序登录领，当日有效，产品内用。",
-      "url": "https://activity.huaweicloud.com/officeace.html#section-3",
       "endsAt": "",
       "usage": "app"
     },
@@ -255,15 +246,6 @@
       "usage": "app"
     },
     {
-      "name": "MobileClaw（中国移动云）",
-      "kind": "monthly",
-      "reward": "每月登录领 1000 万 Token",
-      "note": "仅电脑端、产品内用，呼和浩特资源池。",
-      "url": "https://ecloud.10086.cn/mobilecloud/act/2026-double11",
-      "endsAt": "2026-12-31",
-      "usage": "app"
-    },
-    {
       "name": "蚂蚁百灵",
       "kind": "monthly",
       "reward": "每月 1 日送 ¥10 抵扣券",
@@ -414,6 +396,15 @@
       "note": "11月29日报名截止，需有应用开发能力。",
       "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html",
       "endsAt": "2026-12-05",
+      "usage": "app"
+    },
+    {
+      "name": "华为云码道新用户",
+      "kind": "newuser",
+      "reward": "新用户送 300 积分",
+      "note": "新用户注册即得，码道内置模型、产品内用；自发放起 30 天内有效。",
+      "url": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
+      "endsAt": "2026-12-30",
       "usage": "app"
     },
     {
@@ -570,15 +561,6 @@
       "usage": "api"
     },
     {
-      "name": "智谱 AutoClaw",
-      "kind": "activity",
-      "reward": "本周登录领 1 万积分",
-      "note": "每账号一次、要实名、产品内用；不抵扣自接 API 费用。",
-      "url": "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
-      "endsAt": "2026-11-29",
-      "usage": "app"
-    },
-    {
       "name": "AutoClaw 升级礼",
       "kind": "activity",
       "reward": "升级 2.2.0 并登录领 5000 积分",
@@ -600,7 +582,7 @@
       "name": "OpenCode",
       "kind": "activity",
       "reward": "限时免费多款模型",
-      "note": "Hy4 flash、LongCat 2.5、DeepSeek V4.1 Flash、MiMo、Big Pickle 等，仅 OpenCode 内用；LongCat 日限 100 次。",
+      "note": "Hy4 flash、DeepSeek V4.1 Flash、MiMo-V2.6-Flash、Iceman、Flint 40B、Seaglass Alpha、Big Pickle、Nemotron 3.5 免费版，仅 OpenCode 内用；部分数据用于训练。",
       "url": "https://opencode.ai/docs/console/models/",
       "endsAt": "",
       "usage": "app"
@@ -610,7 +592,7 @@
       "kind": "activity",
       "reward": "Hy4 flash 限时免费",
       "note": "仅 WorkBuddy 内，不含 TokenHub 接口。",
-      "url": "https://hunyuan.tencent.com/research/100145?langVersion=zh",
+      "url": "https://www.tencent.com/zh-cn/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
       "endsAt": "2026-11-30",
       "usage": "app"
     },
