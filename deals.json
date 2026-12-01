@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "source": "aihot.news/free-tokens（2026-11-30 抓取核对）+ 自核条目",
+  "updated": "2026-12-01",
+  "source": "aihot.news/free-tokens（2026-12-01 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -294,19 +294,19 @@
       "name": "EdgeOne Makers",
       "kind": "monthly",
       "reward": "每月 50 万 Token",
-      "note": "仅限技术验证，账号共享额度。",
+      "note": "仅限技术验证，账号共享额度；聊天模型可走兼容 OpenAI/Anthropic 的 API 调用。",
       "url": "https://pages.edgeone.ai/zh/document/limits-and-quotas",
       "endsAt": "",
-      "usage": "app"
+      "usage": "api"
     },
     {
       "name": "书生·端砚",
       "kind": "monthly",
       "reward": "测试期每月送免费墨点（数量以账户为准）",
-      "note": "测试期福利，DeepSeek/GLM/Qwen 等模型按价消耗墨点。",
+      "note": "测试期福利，创建 API Key 后调用平台模型，墨点按模型价格消耗。",
       "url": "https://www.shlab.org.cn/news/5444294",
       "endsAt": "",
-      "usage": "app"
+      "usage": "api"
     },
     {
       "name": "阿里云百炼",
@@ -333,15 +333,6 @@
       "note": "到账金额与有效期以控制台为准，赠送额度过期作废，别囤。",
       "url": "https://platform.deepseek.com/",
       "endsAt": "",
-      "usage": "api"
-    },
-    {
-      "name": "百度千帆",
-      "kind": "newuser",
-      "reward": "新用户送 ¥20 代金券",
-      "note": "要实名，千帆平台所有模型。",
-      "url": "https://cloud.baidu.com/doc/qianfan/index.html",
-      "endsAt": "2026-11-30",
       "usage": "api"
     },
     {
@@ -458,15 +449,6 @@
       "reward": "新用户送 $10 模型调用额度（≈¥67）",
       "note": "免绑卡，余额不足即停。",
       "url": "https://vmodel.ai/docs/api/pricing.html",
-      "endsAt": "",
-      "usage": "api"
-    },
-    {
-      "name": "UCloud 星图新客",
-      "kind": "newuser",
-      "reward": "新客领 ¥25 算力金",
-      "note": "要实名、限新用户、名额有限；星图模型调用抵扣。",
-      "url": "https://www.ucloud.cn/site/active/astraflow-credit",
       "endsAt": "",
       "usage": "api"
     },
@@ -588,15 +570,6 @@
       "usage": "app"
     },
     {
-      "name": "WorkBuddy Hy4 flash",
-      "kind": "activity",
-      "reward": "Hy4 flash 限时免费",
-      "note": "仅 WorkBuddy 内，不含 TokenHub 接口。",
-      "url": "https://www.tencent.com/zh-cn/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
-      "endsAt": "2026-11-30",
-      "usage": "app"
-    },
-    {
       "name": "Agnes AI",
       "kind": "activity",
       "reward": "文本、图片与视频模型限免",
@@ -622,24 +595,6 @@
       "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
       "endsAt": "",
       "usage": "api"
-    },
-    {
-      "name": "Qoder 国际版 HungerG",
-      "kind": "activity",
-      "reward": "限时免费用 HungerG",
-      "note": "国际版 IDE 内 HungerG 不扣 Credits；每日次数以客户端为准。",
-      "url": "https://docs.qoder.com/zh/events/hungerg-free",
-      "endsAt": "2026-11-30",
-      "usage": "app"
-    },
-    {
-      "name": "Qoder 国内版 HungerG",
-      "kind": "activity",
-      "reward": "限时免费用 HungerG",
-      "note": "国内版 IDE 内 HungerG 不扣积分；每日不限次数。",
-      "url": "https://docs.qoder.cn/events/hungerg-free",
-      "endsAt": "2026-11-30",
-      "usage": "app"
     },
     {
       "name": "面壁 MiniCPM-V 4.7",
