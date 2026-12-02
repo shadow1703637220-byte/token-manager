@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01",
-  "source": "aihot.news/free-tokens（2026-12-01 抓取核对）+ 自核条目",
+  "updated": "2026-12-02",
+  "source": "aihot.news/free-tokens（2026-12-02 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -235,6 +235,15 @@
       "url": "https://maas.unisound.com/docs/token-plan/overview",
       "endsAt": "",
       "usage": "api"
+    },
+    {
+      "name": "ImageFree",
+      "kind": "daily",
+      "reward": "免费用 Z-Image-Turbo 文生图",
+      "note": "网页直接用，无需注册；高峰可能排队。",
+      "url": "https://imagefree.net/zh",
+      "endsAt": "",
+      "usage": "app"
     },
     {
       "name": "TRAE 国内版",
@@ -489,15 +498,6 @@
       "usage": "app"
     },
     {
-      "name": "fal Seedance 2.5",
-      "kind": "newuser",
-      "reward": "新账号送 2 段视频（每段 10 秒 480p）",
-      "note": "新账号登录即送，仅限 fal 网页 Playground、Sandbox 与 fal Agent 内使用；注册 7 天内绑付款方式可再得 3 段。",
-      "url": "https://fal.ai/seedance-2.5",
-      "endsAt": "2026-12-01",
-      "usage": "app"
-    },
-    {
       "name": "电信星辰 MaaS",
       "kind": "newuser",
       "reward": "新用户领 10 亿 Token（Xing4.1-Preview）",
@@ -579,15 +579,6 @@
       "usage": "api"
     },
     {
-      "name": "商汤小浣熊",
-      "kind": "activity",
-      "reward": "限时免费用 SenseNova 6.8 Flash",
-      "note": "限小浣熊内体验 SenseNova 6.8 Flash，产品内用；开放平台调用另计费。",
-      "url": "https://sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421",
-      "endsAt": "2026-12-01",
-      "usage": "app"
-    },
-    {
       "name": "小米 MiMo",
       "kind": "activity",
       "reward": "三款 V2.5 语音合成模型限时免费",
@@ -602,6 +593,15 @@
       "reward": "MiniCPM-V 4.7 两款视觉模型限时免费",
       "note": "登录面壁开放平台创建 API Key 调用；图像问答、图表与视频理解，256K 上下文。",
       "url": "https://platform.modelbest.cn/console/docs/models",
+      "endsAt": "",
+      "usage": "api"
+    },
+    {
+      "name": "模思 MOSS-VL",
+      "kind": "activity",
+      "reward": "MOSS-VL-1.0、MOSS-VL-Realtime-1.0 两款视觉模型限时免费",
+      "note": "登录 MOSS 开放平台创建接口密钥调用；每分钟最多 70 次、每天最多 3 万次。",
+      "url": "https://platform.moss.cn/docs/models",
       "endsAt": "",
       "usage": "api"
     },
