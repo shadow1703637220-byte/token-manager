@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-02",
-  "source": "aihot.news/free-tokens（2026-12-02 抓取核对）+ 自核条目",
+  "updated": "2026-12-10",
+  "source": "aihot.news/free-tokens（2026-12-10 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
       "kind": "signin",
       "reward": "每天登录领 200 魔粒，绑实名阿里云账号再 +50",
       "note": "魔粒当日有效，每次调用扣 0.5~2 个（看模型大小）；以前流传的「每天 2000 次」是旧口径，已改魔粒制。",
-      "url": "https://www.modelscope.cn/posts/435591",
+      "url": "https://modelscope.cn/docs/magicube/intro",
       "endsAt": "",
       "usage": "api"
     },
     {
       "name": "秒悟 Meoo",
       "kind": "signin",
-      "reward": "每天登录领 2000 积分",
-      "note": "产品内用，语言/图像等模型。",
+      "reward": "每天登录领 500 积分",
+      "note": "免费版每天首次登录获赠 500 积分；DeepSeek V4.1 Flash 每千输入 2 积分、每千输出 8 积分；产品内用，语言/图像/视频等模型。",
       "url": "https://docs.meoo.com/pricing",
       "endsAt": "",
       "usage": "app"
@@ -23,7 +23,7 @@
     {
       "name": "TRAE",
       "kind": "signin",
-      "reward": "每天签到领 100 积分",
+      "reward": "每天签到领 100 积分（会员 200）",
       "note": "仅电脑端、产品内用；Seed-Evolving 仅会员。",
       "url": "https://docs.trae.cn/ide_plans-and-billing",
       "endsAt": "",
@@ -45,15 +45,6 @@
       "note": "个人体验版，需每日手动领，产品内用。",
       "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
       "endsAt": "2026-12-31",
-      "usage": "app"
-    },
-    {
-      "name": "华为码道 Skill 创新赛",
-      "kind": "signin",
-      "reward": "每日签到领 100 积分",
-      "note": "需报名参赛（11月29日截止）、要有应用开发能力。",
-      "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html",
-      "endsAt": "2026-12-05",
       "usage": "app"
     },
     {
@@ -87,7 +78,7 @@
       "name": "海绵音乐",
       "kind": "signin",
       "reward": "每天登录领 100 积分",
-      "note": "海绵音乐内 Music 5.3 写歌、生成与改编；登录自动发放。",
+      "note": "App 和网页各自发放每日登录积分，余额互通；新用户每天 200 积分；海绵音乐内 Music 5.3 写歌、生成与改编；登录自动发放。",
       "url": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/music/credit_terms.html",
       "endsAt": "",
       "usage": "app"
@@ -99,6 +90,15 @@
       "note": "桌面客户端联网自动签到，每天一次；GLM-5.4、Kimi K3、DeepSeek V4.1 Flash 1017，产品内用。",
       "url": "https://code.phanthy.com/work/daily",
       "endsAt": "",
+      "usage": "app"
+    },
+    {
+      "name": "扣子免费版",
+      "kind": "signin",
+      "reward": "每天登录领 120 积分（活动期间由 60 翻倍至 120）",
+      "note": "个人免费版登录即可领，每个账号每天限领 1 次；2026-12-11 起扣子升级为 TRAE 轻量版（lite.trae.cn），绑定 TRAE 账号后双端积分余额可共享通用；领取后 1 天有效；aihot 页面 2026-12-10 显示还剩 5 天。",
+      "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+      "endsAt": "2026-12-15",
       "usage": "app"
     },
     {
@@ -159,7 +159,7 @@
       "name": "Cloudflare Workers AI",
       "kind": "daily",
       "reward": "每天免费 1 万 Neurons",
-      "note": "免费计划超额即停；覆盖 Qwen/GPT-OSS/Gemma/Llama 等部分模型。",
+      "note": "免费计划超额即停；覆盖 Qwen/GPT-OSS/Gemma/Llama 等部分模型；每天北京时间 08:00 重置。",
       "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "endsAt": "",
       "usage": "api"
@@ -168,7 +168,7 @@
       "name": "面壁 MiniCPM-OCR",
       "kind": "daily",
       "reward": "免费 OCR API",
-      "note": "需手机号验证；MiniCPM-OCR 1.0。",
+      "note": "登录面壁国内开放平台创建 API Key；MiniCPM-OCR-1.0 用于图片和 PDF 文档解析，MiniCPM-OCR-Jev 给识别结果评分；两款输入输出限时免费，免费截止与调用限制以平台为准。",
       "url": "https://platform.modelbest.cn/console/docs/models",
       "endsAt": "",
       "usage": "api"
@@ -244,6 +244,15 @@
       "url": "https://imagefree.net/zh",
       "endsAt": "",
       "usage": "app"
+    },
+    {
+      "name": "Fortytwo",
+      "kind": "daily",
+      "reward": "免费调用 DeepSeek V4.1 Flash 1017：每账号每天最多 300 万未缓存输入、100 万输出 Token",
+      "note": "邮箱注册开通，创建 API Key 后选 deepseek/deepseek-v4.1-flash-1017:free；每分钟 10 次、每小时 250 次；零余额可用；输入输出会用于改进服务，勿提交个人或机密内容。",
+      "url": "https://docs.fortytwo.network/docs/limits",
+      "endsAt": "",
+      "usage": "api"
     },
     {
       "name": "TRAE 国内版",
@@ -330,7 +339,7 @@
       "name": "硅基流动（实名券）",
       "kind": "newuser",
       "reward": "实名认证送 ¥16 代金券",
-      "note": "API/批量推理/微调都能用，含 Pro 模型。",
+      "note": "API/批量推理/微调都能用，含 Pro 模型；老用户也能领，领取后 180 天有效。",
       "url": "https://cloud.siliconflow.cn/",
       "endsAt": "2026-12-31",
       "usage": "api"
@@ -348,7 +357,7 @@
       "name": "CloudBase（微信小程序）",
       "kind": "newuser",
       "reward": "送 10 亿 Token + 10 万张生图",
-      "note": "需微信小程序账号、仅云开发内用；hy4-preview 12月7日下线。",
+      "note": "需微信小程序账号、仅云开发内用；hy3 于 2026-12-30 零点下线并转 hy4-flash，hunyuan-v3 代码须改为 cloudbase；生图需手动切至 hy-image-v3.5-preview。",
       "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
       "endsAt": "2026-12-31",
       "usage": "app"
@@ -384,18 +393,9 @@
       "name": "ZCode",
       "kind": "newuser",
       "reward": "新用户 5 天体验，每天 800 万 Token",
-      "note": "GLM-5.3 每天 300 万 + Flash 每天 500 万，各算各的；仅电脑端。",
+      "note": "GLM-5.4 每天 300 万 + GLM-5.3-Flash 每天 500 万，各算各的；仅电脑端。",
       "url": "https://zcode.z.ai/cn/docs/configuration",
       "endsAt": "",
-      "usage": "app"
-    },
-    {
-      "name": "华为码道创新赛报名",
-      "kind": "newuser",
-      "reward": "报名领 2000 积分",
-      "note": "11月29日报名截止，需有应用开发能力。",
-      "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html",
-      "endsAt": "2026-12-05",
       "usage": "app"
     },
     {
@@ -429,7 +429,7 @@
       "name": "Zed 试用",
       "kind": "newuser",
       "reward": "14 天试用领 $5 额度",
-      "note": "试用期仅部分托管模型。",
+      "note": "开启 Zed Pro 试用后获得 $5 GPT-6 Luna 用量，与 Delta 共用同一笔试用余额；无需信用卡，到期自动转免费版；仅电脑端。",
       "url": "https://zed.dev/docs/account/plans-and-pricing",
       "endsAt": "",
       "usage": "app"
@@ -509,8 +509,8 @@
     {
       "name": "腾讯云混元生 3D",
       "kind": "newuser",
-      "reward": "新人领 100 积分（HY-3D-3.0/3.1/Express）",
-      "note": "首次开通后在模型广场新人免费体验入口选混元生 3D，积分用于同名默认推理服务，领取后 1 年有效。",
+      "reward": "新人领 100 或 500 积分（HY-3D-3.0/3.1/Express 等）",
+      "note": "首次开通后在模型广场新人免费体验入口选混元生 3D；Hy3D 3.6、Texture 3.6 和 Polygen 3.0 系列标示 500 积分，其余表列型号 100 积分；积分用于同名默认推理服务，领取后 1 年有效。",
       "url": "https://cloud.tencent.com/document/product/1823/130053",
       "endsAt": "2026-12-31",
       "usage": "api"
@@ -527,9 +527,45 @@
     {
       "name": "PhanthyWork 新用户",
       "kind": "newuser",
-      "reward": "新用户领 3000 积分",
-      "note": "大陆手机号注册并短信验证，体验积分自动到账；体验期 30 天，产品内用。",
+      "reward": "新用户领 3000 积分，每 30 天发放一次",
+      "note": "大陆手机号注册并短信验证，体验积分自动到账；体验期 30 天，产品内用；可与每日签到 300 积分叠加。",
       "url": "https://code.phanthy.com/token-plan",
+      "endsAt": "",
+      "usage": "app"
+    },
+    {
+      "name": "LandingAI",
+      "kind": "newuser",
+      "reward": "新用户领 1000 文档识别积分（约可处理 660 页典型商务文档）",
+      "note": "新账号自动进入 Explore 档获 1000 积分，官网体验台和模型接口共用；无需绑卡；注册后 90 天有效。",
+      "url": "https://landing.ai/pricing-agentic-apis",
+      "endsAt": "",
+      "usage": "api"
+    },
+    {
+      "name": "VLM Run",
+      "kind": "newuser",
+      "reward": "新用户送 $10 模型调用额度（≈¥67）",
+      "note": "新账号自动获得一次性 $10 余额，无需绑卡；Starter 每分钟最多 10 次请求，可用 Orion 2 视觉接口处理文档、图片和视频。",
+      "url": "https://vlm.run/pricing",
+      "endsAt": "",
+      "usage": "api"
+    },
+    {
+      "name": "腾讯云 TokenHub",
+      "kind": "newuser",
+      "reward": "首次开通：语言与多模态理解模型各送 100 万 Token",
+      "note": "开通 TokenHub 后在模型广场或开通管理勾选领取（首次调用也可自动领）；每主账号每模型限领一次，仅抵同名默认推理服务；领取后 1 年有效。",
+      "url": "https://cloud.tencent.com/document/product/1823/130053",
+      "endsAt": "2026-12-31",
+      "usage": "api"
+    },
+    {
+      "name": "Agenta",
+      "kind": "newuser",
+      "reward": "免费版注册赠 500 积分",
+      "note": "注册 Agenta 云端免费版，组织获赠 500 积分；另每月最多 10 天每日赠 75 积分（北京时间 8 点清零）；免绑卡、用完即停；智能体运行时按 50 积分/小时扣分。",
+      "url": "https://www.agenta.ai/pricing",
       "endsAt": "",
       "usage": "app"
     },
@@ -552,19 +588,10 @@
       "usage": "app"
     },
     {
-      "name": "Devin Desktop",
-      "kind": "activity",
-      "reward": "免费用 SWE-2 Flash Medium",
-      "note": "仅电脑端；High/Max 需付费套餐。",
-      "url": "https://docs.devin.ai/desktop/models",
-      "endsAt": "2026-12-05",
-      "usage": "app"
-    },
-    {
       "name": "OpenCode",
       "kind": "activity",
       "reward": "限时免费多款模型",
-      "note": "Hy4 flash、DeepSeek V4.1 Flash、MiMo-V2.6-Flash、Iceman、Flint 40B、Seaglass Alpha、Big Pickle、Nemotron 3.5 免费版，仅 OpenCode 内用；部分数据用于训练。",
+      "note": "Hy4 flash、DeepSeek V4.1 Flash、MiMo-V2.6-Flash、Iceman、Flint 40B、Seaglass Alpha、Big Pickle、Nemotron 3.5 免费版，仅 OpenCode 内用；另有 Muse Ember 1.1、Jev 1.13、Tidepool Alpha、SubQ Savant 1.4；部分数据用于训练。",
       "url": "https://opencode.ai/docs/console/models/",
       "endsAt": "",
       "usage": "app"
@@ -591,7 +618,7 @@
       "name": "面壁 MiniCPM-V 4.7",
       "kind": "activity",
       "reward": "MiniCPM-V 4.7 两款视觉模型限时免费",
-      "note": "登录面壁开放平台创建 API Key 调用；图像问答、图表与视频理解，256K 上下文。",
+      "note": "登录面壁开放平台创建 API Key 调用；MiniCPM-V-4.7-1B、MiniCPM-V-4.7-35B-A3B 两款视觉模型限时免费；图像问答、图表与视频理解，256K 上下文。",
       "url": "https://platform.modelbest.cn/console/docs/models",
       "endsAt": "",
       "usage": "api"
@@ -615,12 +642,66 @@
       "usage": "api"
     },
     {
-      "name": "千问办公 MiniMax M3.1 Flash 限免",
+      "name": "硅基流动 Xing4.1-Preview 限时免费",
       "kind": "activity",
-      "reward": "限时免费用 MiniMax M3.1 Flash 文本推理",
-      "note": "个人免费版可用，仅文本推理免积分，联网搜索、图片和音视频仍可能扣积分。",
-      "url": "https://docs.qwenwork.cn/activity/minimax-m3-1-flash-free",
-      "endsAt": "2026-12-02",
+      "reward": "Xing4.1-Preview 限时免费调用（输入、输出、缓存命中均免费）",
+      "note": "完成实名认证后可直接通过硅基流动模型接口调用；2026-12-16 起恢复收费。",
+      "url": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
+      "endsAt": "2026-12-15",
+      "usage": "api"
+    },
+    {
+      "name": "Qoder 国际版 MiniMax M4 每日限免",
+      "kind": "activity",
+      "reward": "MiniMax M4 每日限免（每日额度内不扣积分）",
+      "note": "新注册用户和个人版付费老用户（Lite、Pro、Pro+、Ultra）自动获得每日免费额度，各端共享，零积分也能用；每天北京时间 0 点重置；试用期已结束的免费账号、团队版和企业版没有此额度。",
+      "url": "https://docs.qoder.com/zh/events/minimax-m4-discount",
+      "endsAt": "2026-12-12",
+      "usage": "app"
+    },
+    {
+      "name": "Qoder 国内版 MiniMax M4 每日限免",
+      "kind": "activity",
+      "reward": "MiniMax M4 每日限免（每日额度内不扣积分）",
+      "note": "新注册用户和个人版付费老用户（含会员卡）自动获得每日免费额度，各端共享，零积分也能用；每天北京时间 0 点重置；试用期已结束的免费账号、团队版和企业版没有此额度。",
+      "url": "https://docs.qoder.cn/events/minimax-m4-discount",
+      "endsAt": "2026-12-12",
+      "usage": "app"
+    },
+    {
+      "name": "模思 MOSS-Live-1.1",
+      "kind": "activity",
+      "reward": "MOSS-Live-1.1 实时音视频对话限时免费",
+      "note": "在 MOSS 开放平台创建接口密钥，通过 WebSocket /v1/realtime 调用；每用户最多 3 路并发，单次最长 60 分钟；限免期间对话与会话内 WebSearch 均为 ¥0。",
+      "url": "https://platform.moss.cn/docs/models/moss-live-1.1",
+      "endsAt": "",
+      "usage": "api"
+    },
+    {
+      "name": "ScaleDown",
+      "kind": "activity",
+      "reward": "12 月限免五款专用模型（Classify、Extract、Toolcall、Summarize、Compress）",
+      "note": "12 月自助注册创建 API Key 即可免费使用五款专用解码模型，无需绑卡；定价页另标注新账户赠送 5000 万 Token 起步额度，具体可用限额以控制台为准。",
+      "url": "https://docs.scaledown.ai/introduction",
+      "endsAt": "2026-12-31",
+      "usage": "api"
+    },
+    {
+      "name": "TRAE 国内版 Kuka-T 限时免费",
+      "kind": "activity",
+      "reward": "限时免费用 Kuka-T（每日限额内扣 0 积分）",
+      "note": "TRAE 国内版个人版用户在每日限额内使用 Kuka-T；次数按账号在各设备和会话间共享，北京时间每天 0 点重置，未用完不累计；仅电脑端。",
+      "url": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
+      "endsAt": "2026-12-17",
+      "usage": "app"
+    },
+    {
+      "name": "WorkBuddy Hy4 flash 限时免费",
+      "kind": "activity",
+      "reward": "WorkBuddy 内 Hy4 flash 限时免费（每天有免费额度）",
+      "note": "在 WorkBuddy 客户端的模型选择器选 Hy4 flash；订阅用户每日免费额度更高，额度和刷新时间以客户端显示为准；用完后继续使用消耗积分；仅电脑端。",
+      "url": "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ",
+      "endsAt": "2026-12-31",
       "usage": "app"
     }
   ]
