@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10",
-  "source": "aihot.news/free-tokens（2026-12-10 抓取核对）+ 自核条目",
+  "updated": "2026-12-11",
+  "source": "aihot.news/free-tokens（2026-12-11 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -42,7 +42,7 @@
       "name": "华为云码道",
       "kind": "signin",
       "reward": "每天签到领 50 积分",
-      "note": "个人体验版，需每日手动领，产品内用。",
+      "note": "个人体验版，需每日手动领，当日领取当日有效，产品内用。",
       "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
       "endsAt": "2026-12-31",
       "usage": "app"
@@ -96,7 +96,7 @@
       "name": "扣子免费版",
       "kind": "signin",
       "reward": "每天登录领 120 积分（活动期间由 60 翻倍至 120）",
-      "note": "个人免费版登录即可领，每个账号每天限领 1 次；2026-12-11 起扣子升级为 TRAE 轻量版（lite.trae.cn），绑定 TRAE 账号后双端积分余额可共享通用；领取后 1 天有效；aihot 页面 2026-12-10 显示还剩 5 天。",
+      "note": "个人免费版登录即可领，每个账号每天限领 1 次；2026-12-11 起扣子升级为 TRAE 轻量版（lite.trae.cn），绑定 TRAE 账号后无论是否付费会员双端积分余额可共享通用；领取后 1 天有效；aihot 页面 2026-12-11 显示还剩 4 天。",
       "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
       "endsAt": "2026-12-15",
       "usage": "app"
@@ -492,7 +492,7 @@
       "name": "千问办公",
       "kind": "newuser",
       "reward": "首次激活桌面端送 30 天基础版（500 积分）",
-      "note": "个人基础版可用模型；限首次激活，需完成新手任务，仅电脑端。",
+      "note": "个人基础版可用模型；限首次激活，需完成新手任务，仅电脑端；活动期间标准模式纯文本任务不限量，图片、音视频等任务按实际用量扣积分。",
       "url": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
       "endsAt": "",
       "usage": "app"
@@ -501,7 +501,7 @@
       "name": "电信星辰 MaaS",
       "kind": "newuser",
       "reward": "新用户领 10 亿 Token（Xing4.1-Preview）",
-      "note": "每账号限领一次，领券后在电脑端星辰 MaaS 开通管理 0 元核销，10 日内有效。",
+      "note": "仅主账号限领一次、子账号不能领，领券后在电脑端星辰 MaaS 开通管理实名 0 元核销，10 日内有效；平台另有按量后付费，开通前确认额度用完后的计费规则。",
       "url": "https://console.teleai.com.cn/model-service-web/coupon",
       "endsAt": "2026-12-15",
       "usage": "api"
@@ -564,10 +564,28 @@
       "name": "Agenta",
       "kind": "newuser",
       "reward": "免费版注册赠 500 积分",
-      "note": "注册 Agenta 云端免费版，组织获赠 500 积分；另每月最多 10 天每日赠 75 积分（北京时间 8 点清零）；免绑卡、用完即停；智能体运行时按 50 积分/小时扣分。",
+      "note": "注册 Agenta 云端免费版，组织获赠 500 积分；另每月最多 10 天每日赠 75 积分（北京时间 8 点清零）；免绑卡、用完即停；智能体运行时按 50 积分/小时扣分；Gemini 3.7/3.8 Flash 将于 2027 年 1 月起单价翻倍。",
       "url": "https://www.agenta.ai/pricing",
       "endsAt": "",
       "usage": "app"
+    },
+    {
+      "name": "商汤小浣熊",
+      "kind": "newuser",
+      "reward": "新用户最高领 9000 积分（注册 3000 + 桌面端首登 3000 + 手机应用首登 3000）",
+      "note": "小浣熊内日日新 SenseNova 模型及 AI 办公任务按用量扣积分，产品内用；奖励积分到账后 1 年有效；活动页 12000 积分上限另含受邀活跃和首次付费奖励。",
+      "url": "https://xiaohuanxiong.com/events/tasks",
+      "endsAt": "",
+      "usage": "app"
+    },
+    {
+      "name": "优刻得星图",
+      "kind": "newuser",
+      "reward": "新客领 ¥25 星力卡（算力金）",
+      "note": "注册优刻得并实名后从活动页领取，抵扣星图模型调用费；新客户每人限领、限兑一张，名额有限先到先得；具体可抵扣型号以星力卡适用范围为准。",
+      "url": "https://www.ucloud.cn/site/active/astraflow-credit",
+      "endsAt": "",
+      "usage": "api"
     },
     {
       "name": "火山引擎 11.11 AI 智选",
