@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "source": "aihot.news/free-tokens（2026-12-11 抓取核对）+ 自核条目",
+  "updated": "2026-12-13",
+  "source": "aihot.news/free-tokens（2026-12-13 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -669,24 +669,6 @@
       "usage": "api"
     },
     {
-      "name": "Qoder 国际版 MiniMax M4 每日限免",
-      "kind": "activity",
-      "reward": "MiniMax M4 每日限免（每日额度内不扣积分）",
-      "note": "新注册用户和个人版付费老用户（Lite、Pro、Pro+、Ultra）自动获得每日免费额度，各端共享，零积分也能用；每天北京时间 0 点重置；试用期已结束的免费账号、团队版和企业版没有此额度。",
-      "url": "https://docs.qoder.com/zh/events/minimax-m4-discount",
-      "endsAt": "2026-12-12",
-      "usage": "app"
-    },
-    {
-      "name": "Qoder 国内版 MiniMax M4 每日限免",
-      "kind": "activity",
-      "reward": "MiniMax M4 每日限免（每日额度内不扣积分）",
-      "note": "新注册用户和个人版付费老用户（含会员卡）自动获得每日免费额度，各端共享，零积分也能用；每天北京时间 0 点重置；试用期已结束的免费账号、团队版和企业版没有此额度。",
-      "url": "https://docs.qoder.cn/events/minimax-m4-discount",
-      "endsAt": "2026-12-12",
-      "usage": "app"
-    },
-    {
       "name": "模思 MOSS-Live-1.1",
       "kind": "activity",
       "reward": "MOSS-Live-1.1 实时音视频对话限时免费",
@@ -720,6 +702,15 @@
       "note": "在 WorkBuddy 客户端的模型选择器选 Hy4 flash；订阅用户每日免费额度更高，额度和刷新时间以客户端显示为准；用完后继续使用消耗积分；仅电脑端。",
       "url": "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ",
       "endsAt": "2026-12-31",
+      "usage": "app"
+    },
+    {
+      "name": "TRAE 国内版新用户 MiniMax M4 限时免费",
+      "kind": "activity",
+      "reward": "新用户限时免费使用 MiniMax M4",
+      "note": "12月9日00:00至12月16日23:59期间新注册 TRAE 中国版账号的用户，登录 TRAE 中国版桌面端即可限时免费使用 MiniMax-M4；仅电脑端、产品内用，老用户不在此列。",
+      "url": "https://forum.trae.cn/t/topic/610660",
+      "endsAt": "2026-12-16",
       "usage": "app"
     }
   ]
