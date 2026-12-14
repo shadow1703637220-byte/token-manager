@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "source": "aihot.news/free-tokens（2026-12-13 抓取核对）+ 自核条目",
+  "updated": "2026-12-14",
+  "source": "aihot.news/free-tokens（2026-12-14 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -406,15 +406,6 @@
       "url": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
       "endsAt": "2026-12-30",
       "usage": "app"
-    },
-    {
-      "name": "Telnyx",
-      "kind": "newuser",
-      "reward": "新用户送 $25 AI 额度（≈¥167）",
-      "note": "无需绑卡；升级后变 $5。",
-      "url": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
-      "endsAt": "",
-      "usage": "api"
     },
     {
       "name": "Nace AI 新人",
