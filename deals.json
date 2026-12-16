@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "source": "aihot.news/free-tokens（2026-12-15 抓取核对）+ 自核条目",
+  "updated": "2026-12-16",
+  "source": "aihot.news/free-tokens（2026-12-16 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -90,15 +90,6 @@
       "note": "桌面客户端联网自动签到，每天一次；GLM-5.4、Kimi K3、DeepSeek V4.1 Flash 1017，产品内用。",
       "url": "https://code.phanthy.com/work/daily",
       "endsAt": "",
-      "usage": "app"
-    },
-    {
-      "name": "扣子免费版",
-      "kind": "signin",
-      "reward": "每天登录领 120 积分（活动期间由 60 翻倍至 120）",
-      "note": "个人免费版登录即可领，每个账号每天限领 1 次；2026-12-11 起扣子升级为 TRAE 轻量版（lite.trae.cn），绑定 TRAE 账号后无论是否付费会员双端积分余额可共享通用；领取后 1 天有效；aihot 页面 2026-12-11 显示还剩 4 天。",
-      "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
-      "endsAt": "2026-12-15",
       "usage": "app"
     },
     {
@@ -357,7 +348,7 @@
       "name": "CloudBase（微信小程序）",
       "kind": "newuser",
       "reward": "送 10 亿 Token + 10 万张生图",
-      "note": "需微信小程序账号、仅云开发内用；hy3 于 2026-12-30 零点下线并转 hy4-flash，hunyuan-v3 代码须改为 cloudbase；生图需手动切至 hy-image-v3.5-preview。",
+      "note": "需微信小程序账号、仅云开发内用；生文 hy4-flash、hy4、DeepSeek V4.1 Flash/1017，生图需手动切至 hy-image-v3.5-preview；2026-12-21 起仅小程序基础库、云函数/云托管、云开发控制台可抵扣赠额，其他来源改扣套餐额度；资源包自申请成功起 6 个月有效。",
       "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
       "endsAt": "2026-12-31",
       "usage": "app"
@@ -489,15 +480,6 @@
       "usage": "app"
     },
     {
-      "name": "电信星辰 MaaS",
-      "kind": "newuser",
-      "reward": "新用户领 10 亿 Token（Xing4.1-Preview）",
-      "note": "仅主账号限领一次、子账号不能领，领券后在电脑端星辰 MaaS 开通管理实名 0 元核销，10 日内有效；平台另有按量后付费，开通前确认额度用完后的计费规则。",
-      "url": "https://console.teleai.com.cn/model-service-web/coupon",
-      "endsAt": "2026-12-15",
-      "usage": "api"
-    },
-    {
       "name": "腾讯云混元生 3D",
       "kind": "newuser",
       "reward": "新人领 100 或 500 积分（HY-3D-3.0/3.1/Express 等）",
@@ -600,7 +582,7 @@
       "name": "OpenCode",
       "kind": "activity",
       "reward": "限时免费多款模型",
-      "note": "Hy4 flash、DeepSeek V4.1 Flash、MiMo-V2.6-Flash、Iceman、Flint 40B、Seaglass Alpha、Big Pickle、Nemotron 3.5 免费版，仅 OpenCode 内用；另有 Muse Ember 1.1、Jev 1.13、Tidepool Alpha、SubQ Savant 1.4；部分数据用于训练。",
+      "note": "Hy4 flash、DeepSeek V4.1 Flash 1214 免费版、Muse Ember 1.1、MiMo-V2.6-Flash、Jev 1.13、Tidepool Alpha、SubQ Savant 1.4、Flint 1.1、Iceman、Big Pickle、两款 Nemotron 3.5，仅 OpenCode 内用；选带 Free 的模型，部分数据用于训练、Nemotron 仅测试。",
       "url": "https://opencode.ai/docs/console/models/",
       "endsAt": "",
       "usage": "app"
@@ -648,15 +630,6 @@
       "note": "实名后创建 API Key，经 SystemOne 接口调用；每分钟最多 100 次请求。",
       "url": "https://maas.unisound.com/model-hub/u2-decision",
       "endsAt": "",
-      "usage": "api"
-    },
-    {
-      "name": "硅基流动 Xing4.1-Preview 限时免费",
-      "kind": "activity",
-      "reward": "Xing4.1-Preview 限时免费调用（输入、输出、缓存命中均免费）",
-      "note": "完成实名认证后可直接通过硅基流动模型接口调用；2026-12-16 起恢复收费。",
-      "url": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
-      "endsAt": "2026-12-15",
       "usage": "api"
     },
     {
