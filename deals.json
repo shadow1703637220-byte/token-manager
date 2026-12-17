@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "source": "aihot.news/free-tokens（2026-12-16 抓取核对）+ 自核条目",
+  "updated": "2026-12-17",
+  "source": "aihot.news/free-tokens（2026-12-17 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -651,10 +651,19 @@
       "usage": "api"
     },
     {
-      "name": "TRAE 国内版 Kuka-T 限时免费",
+      "name": "七牛云 Conatus",
       "kind": "activity",
-      "reward": "限时免费用 Kuka-T（每日限额内扣 0 积分）",
-      "note": "TRAE 国内版个人版用户在每日限额内使用 Kuka-T；次数按账号在各设备和会话间共享，北京时间每天 0 点重置，未用完不累计；仅电脑端。",
+      "reward": "每天免费 1 亿 Token（到 12 月 31 日）",
+      "note": "登录实名后在控制台建密钥调用 qiniu/conatus-free，符合风控账号每天 1 亿 Token 输入输出合计（含缓存输入），账号下所有密钥共享，北京时间零点重置、用完当天停；单笔充值超 100 元可提高额度。",
+      "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "endsAt": "2026-12-31",
+      "usage": "api"
+    },
+    {
+      "name": "TRAE 国内版 Coze-2.2-Turbo 限时免费",
+      "kind": "activity",
+      "reward": "限时免费用 Coze-2.2-Turbo（每日限额内扣 0 积分）",
+      "note": "TRAE 国内版个人版用户在每日限额内使用 Coze-2.2-Turbo（原 Kuka-T 更名）；次数按账号在各设备和会话间共享，北京时间每天 0 点重置，未用完不累计；仅电脑端。2026-12-17 中午 12 点截止。",
       "url": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
       "endsAt": "2026-12-17",
       "usage": "app"
@@ -666,15 +675,6 @@
       "note": "在 WorkBuddy 客户端的模型选择器选 Hy4 flash；订阅用户每日免费额度更高，额度和刷新时间以客户端显示为准；用完后继续使用消耗积分；仅电脑端。",
       "url": "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ",
       "endsAt": "2026-12-31",
-      "usage": "app"
-    },
-    {
-      "name": "TRAE 国内版新用户 MiniMax M4 限时免费",
-      "kind": "activity",
-      "reward": "新用户限时免费使用 MiniMax M4",
-      "note": "12月9日00:00至12月16日23:59期间新注册 TRAE 中国版账号的用户，登录 TRAE 中国版桌面端即可限时免费使用 MiniMax-M4；仅电脑端、产品内用，老用户不在此列。",
-      "url": "https://forum.trae.cn/t/topic/610660",
-      "endsAt": "2026-12-16",
       "usage": "app"
     }
   ]
