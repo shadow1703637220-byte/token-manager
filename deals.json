@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "source": "aihot.news/free-tokens（2026-12-17 抓取核对）+ 自核条目",
+  "updated": "2026-12-18",
+  "source": "aihot.news/free-tokens（2026-12-18 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -658,15 +658,6 @@
       "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "endsAt": "2026-12-31",
       "usage": "api"
-    },
-    {
-      "name": "TRAE 国内版 Coze-2.2-Turbo 限时免费",
-      "kind": "activity",
-      "reward": "限时免费用 Coze-2.2-Turbo（每日限额内扣 0 积分）",
-      "note": "TRAE 国内版个人版用户在每日限额内使用 Coze-2.2-Turbo（原 Kuka-T 更名）；次数按账号在各设备和会话间共享，北京时间每天 0 点重置，未用完不累计；仅电脑端。2026-12-17 中午 12 点截止。",
-      "url": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
-      "endsAt": "2026-12-17",
-      "usage": "app"
     },
     {
       "name": "WorkBuddy Hy4 flash 限时免费",
