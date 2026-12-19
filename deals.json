@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "source": "aihot.news/free-tokens（2026-12-18 抓取核对）+ 自核条目",
+  "updated": "2026-12-19",
+  "source": "aihot.news/free-tokens（2026-12-19 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -89,6 +89,15 @@
       "reward": "每天签到领 300 积分",
       "note": "桌面客户端联网自动签到，每天一次；GLM-5.4、Kimi K3、DeepSeek V4.1 Flash 1017，产品内用。",
       "url": "https://code.phanthy.com/work/daily",
+      "endsAt": "",
+      "usage": "app"
+    },
+    {
+      "name": "讯飞 AStudio",
+      "kind": "signin",
+      "reward": "每天登录领 100 积分",
+      "note": "下载登录 AStudio 客户端，免费体验版每日登录领 100 积分、每笔有效 31 天；新用户另有限时赠送 1000 积分、有效 3 个月；星火专属积分仅用于星火模型，通用积分可用于其他模型及收费工具，到账类型以客户端为准；标签含「到期自动扣费·限时福利」，留意续费。",
+      "url": "https://agent.xfyun.cn/studio-guide/pricing",
       "endsAt": "",
       "usage": "app"
     },
@@ -348,7 +357,7 @@
       "name": "CloudBase（微信小程序）",
       "kind": "newuser",
       "reward": "送 10 亿 Token + 10 万张生图",
-      "note": "需微信小程序账号、仅云开发内用；生文 hy4-flash、hy4、DeepSeek V4.1 Flash/1017，生图需手动切至 hy-image-v3.5-preview；2026-12-21 起仅小程序基础库、云函数/云托管、云开发控制台可抵扣赠额，其他来源改扣套餐额度；资源包自申请成功起 6 个月有效。",
+      "note": "需微信小程序账号、仅云开发内用；生文 hy4-flash、hy4、DeepSeek V4.1 Flash/1017，生图需手动切至 hy-image-v3.5-preview；2026-12-24 起仅小程序基础库、云函数/云托管、云开发控制台可抵扣赠额，其他来源改扣套餐额度；资源包自申请成功起 6 个月有效。",
       "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
       "endsAt": "2026-12-31",
       "usage": "app"
@@ -561,6 +570,15 @@
       "usage": "api"
     },
     {
+      "name": "超算互联网",
+      "kind": "newuser",
+      "reward": "新用户免费领 1 亿 Token",
+      "note": "活动期首次注册用户下载登录客户端、在新人专享入口领取，每人一次、每日库存有限；到账后 30 天有效，首期默认 GLM-5.3-Flash、实际以到账为准；赠额用完后扣现金余额，请及时停止调用。",
+      "url": "https://www.scnet.cn/home/subject/double11/index.html",
+      "endsAt": "2026-12-31",
+      "usage": "api"
+    },
+    {
       "name": "火山引擎 11.11 AI 智选",
       "kind": "activity",
       "reward": "活动称共 2500 万 tokens 可领：实名后每模型每天再送 200 万刷新",
@@ -618,9 +636,9 @@
       "name": "模思 MOSS-VL",
       "kind": "activity",
       "reward": "MOSS-VL-1.0、MOSS-VL-Realtime-1.0 两款视觉模型限时免费",
-      "note": "登录 MOSS 开放平台创建接口密钥调用；每分钟最多 70 次、每天最多 3 万次。",
+      "note": "登录 MOSS 开放平台创建接口密钥调用；每分钟最多 70 次、每天最多 3 万次；限免还剩 2 天（12月19日页面显示，推算到 12月21日）。",
       "url": "https://platform.moss.cn/docs/models",
-      "endsAt": "",
+      "endsAt": "2026-12-21",
       "usage": "api"
     },
     {
@@ -636,9 +654,9 @@
       "name": "模思 MOSS-Live-1.1",
       "kind": "activity",
       "reward": "MOSS-Live-1.1 实时音视频对话限时免费",
-      "note": "在 MOSS 开放平台创建接口密钥，通过 WebSocket /v1/realtime 调用；每用户最多 3 路并发，单次最长 60 分钟；限免期间对话与会话内 WebSearch 均为 ¥0。",
+      "note": "在 MOSS 开放平台创建接口密钥，通过 WebSocket /v1/realtime 调用；每用户最多 3 路并发，单次最长 60 分钟；限免期间对话与会话内 WebSearch 均为 ¥0；限免还剩 2 天（12月19日页面显示，推算到 12月21日）。",
       "url": "https://platform.moss.cn/docs/models/moss-live-1.1",
-      "endsAt": "",
+      "endsAt": "2026-12-21",
       "usage": "api"
     },
     {
