@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19",
-  "source": "aihot.news/free-tokens（2026-12-19 抓取核对）+ 自核条目",
+  "updated": "2026-12-22",
+  "source": "aihot.news/free-tokens（2026-12-22 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -98,6 +98,15 @@
       "reward": "每天登录领 100 积分",
       "note": "下载登录 AStudio 客户端，免费体验版每日登录领 100 积分、每笔有效 31 天；新用户另有限时赠送 1000 积分、有效 3 个月；星火专属积分仅用于星火模型，通用积分可用于其他模型及收费工具，到账类型以客户端为准；标签含「到期自动扣费·限时福利」，留意续费。",
       "url": "https://agent.xfyun.cn/studio-guide/pricing",
+      "endsAt": "",
+      "usage": "app"
+    },
+    {
+      "name": "商汤小浣熊每日签到",
+      "kind": "signin",
+      "reward": "每天领 300 积分",
+      "note": "免费版标准模型及 AI 办公任务，产品内用；每日手动领取（当日 24 点前，同一账号各端只领一次），需完成验证，每笔领取后 7 天有效；仅限标准模型按用量扣分。",
+      "url": "https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html",
       "endsAt": "",
       "usage": "app"
     },
@@ -633,30 +642,12 @@
       "usage": "api"
     },
     {
-      "name": "模思 MOSS-VL",
-      "kind": "activity",
-      "reward": "MOSS-VL-1.0、MOSS-VL-Realtime-1.0 两款视觉模型限时免费",
-      "note": "登录 MOSS 开放平台创建接口密钥调用；每分钟最多 70 次、每天最多 3 万次；限免还剩 2 天（12月19日页面显示，推算到 12月21日）。",
-      "url": "https://platform.moss.cn/docs/models",
-      "endsAt": "2026-12-21",
-      "usage": "api"
-    },
-    {
       "name": "云知声 U2-Decision",
       "kind": "activity",
       "reward": "U2-Decision 决策模型限时免费调用",
       "note": "实名后创建 API Key，经 SystemOne 接口调用；每分钟最多 100 次请求。",
       "url": "https://maas.unisound.com/model-hub/u2-decision",
       "endsAt": "",
-      "usage": "api"
-    },
-    {
-      "name": "模思 MOSS-Live-1.1",
-      "kind": "activity",
-      "reward": "MOSS-Live-1.1 实时音视频对话限时免费",
-      "note": "在 MOSS 开放平台创建接口密钥，通过 WebSocket /v1/realtime 调用；每用户最多 3 路并发，单次最长 60 分钟；限免期间对话与会话内 WebSearch 均为 ¥0；限免还剩 2 天（12月19日页面显示，推算到 12月21日）。",
-      "url": "https://platform.moss.cn/docs/models/moss-live-1.1",
-      "endsAt": "2026-12-21",
       "usage": "api"
     },
     {
