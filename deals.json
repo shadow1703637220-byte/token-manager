@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "source": "aihot.news/free-tokens（2026-12-22 抓取核对）+ 自核条目",
+  "updated": "2026-12-23",
+  "source": "aihot.news/free-tokens（2026-12-23 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -585,6 +585,15 @@
       "note": "活动期首次注册用户下载登录客户端、在新人专享入口领取，每人一次、每日库存有限；到账后 30 天有效，首期默认 GLM-5.3-Flash、实际以到账为准；赠额用完后扣现金余额，请及时停止调用。",
       "url": "https://www.scnet.cn/home/subject/double11/index.html",
       "endsAt": "2026-12-31",
+      "usage": "api"
+    },
+    {
+      "name": "中国电信星辰",
+      "kind": "newuser",
+      "reward": "免费领 1 亿 Token",
+      "note": "天翼 AI 开放平台 TeleChat3-438B-A24B 模型额度，需实名；具体领取条件与有效期以平台控制台为准。",
+      "url": "https://www.teleai.com.cn/doc/Db1uOUi4PRXb2ZXtHaNv/cbJTcY905Q1b3lIA8FZV",
+      "endsAt": "",
       "usage": "api"
     },
     {
