@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "source": "aihot.news/free-tokens（2026-12-23 抓取核对）+ 自核条目",
+  "updated": "2026-12-24",
+  "source": "aihot.news/free-tokens（2026-12-24 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -78,8 +78,8 @@
       "name": "海绵音乐",
       "kind": "signin",
       "reward": "每天登录领 100 积分",
-      "note": "App 和网页各自发放每日登录积分，余额互通；新用户每天 200 积分；海绵音乐内 Music 5.3 写歌、生成与改编；登录自动发放。",
-      "url": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/music/credit_terms.html",
+      "note": "App 和网页各自发放每日登录积分，余额互通；新用户每天 200 积分；海绵音乐内 Music 5.3 写歌、生成与改编；登录自动发放。分享另送 50 积分/次（每天最多 5 次，3 个月过期）。",
+      "url": "https://www.haimian.com/",
       "endsAt": "",
       "usage": "app"
     },
@@ -591,7 +591,7 @@
       "name": "中国电信星辰",
       "kind": "newuser",
       "reward": "免费领 1 亿 Token",
-      "note": "天翼 AI 开放平台 TeleChat3-438B-A24B 模型额度，需实名；具体领取条件与有效期以平台控制台为准。",
+      "note": "天翼 AI 开放平台 TeleChat3-438B-A24B 模型额度，需实名，在开通管理选免费试用；领取后 3 个月有效、每秒最多 1 次请求，折合约 ¥200。",
       "url": "https://www.teleai.com.cn/doc/Db1uOUi4PRXb2ZXtHaNv/cbJTcY905Q1b3lIA8FZV",
       "endsAt": "",
       "usage": "api"
@@ -647,6 +647,15 @@
       "reward": "MiniCPM-V 4.7 两款视觉模型限时免费",
       "note": "登录面壁开放平台创建 API Key 调用；MiniCPM-V-4.7-1B、MiniCPM-V-4.7-35B-A3B 两款视觉模型限时免费；图像问答、图表与视频理解，256K 上下文。",
       "url": "https://platform.modelbest.cn/console/docs/models",
+      "endsAt": "",
+      "usage": "api"
+    },
+    {
+      "name": "模思 MOSS-MOVA-1.1",
+      "kind": "activity",
+      "reward": "视频生成模型限时免费",
+      "note": "注册创建 API Key，文生/首尾帧生带音轨视频，不扣积分；每用户同时 1 个任务（含排队最多 3 个），4–15 秒、480p/768p，视频保留 90 天；结束时间另行公告。",
+      "url": "https://platform.moss.cn/docs/models/moss-mova-1.1",
       "endsAt": "",
       "usage": "api"
     },
