@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "source": "aihot.news/free-tokens（2026-12-24 抓取核对）+ 自核条目",
+  "updated": "2026-12-25",
+  "source": "aihot.news/free-tokens（2026-12-25 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -618,7 +618,7 @@
       "name": "OpenCode",
       "kind": "activity",
       "reward": "限时免费多款模型",
-      "note": "Hy4 flash、DeepSeek V4.1 Flash 1214 免费版、Muse Ember 1.1、MiMo-V2.6-Flash、Jev 1.13、Tidepool Alpha、SubQ Savant 1.4、Flint 1.1、Iceman、Big Pickle、两款 Nemotron 3.5，仅 OpenCode 内用；选带 Free 的模型，部分数据用于训练、Nemotron 仅测试。",
+      "note": "Hy4.1 flash、DeepSeek V4.1 Flash 1214 免费版、Muse Ember 1.1、MiMo-V2.6-Flash、Jev 1.13、Tidepool Alpha、Flint 1.1、Iceman、Big Pickle、两款 Nemotron 3.5，仅 OpenCode 内用；选带 Free 的模型，部分数据用于训练、Nemotron 仅测试。",
       "url": "https://opencode.ai/docs/console/models/",
       "endsAt": "",
       "usage": "app"
