@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "source": "aihot.news/free-tokens（2026-12-25 抓取核对）+ 自核条目",
+  "updated": "2026-12-28",
+  "source": "aihot.news/free-tokens（2026-12-28 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -96,7 +96,7 @@
       "name": "讯飞 AStudio",
       "kind": "signin",
       "reward": "每天登录领 100 积分",
-      "note": "下载登录 AStudio 客户端，免费体验版每日登录领 100 积分、每笔有效 31 天；新用户另有限时赠送 1000 积分、有效 3 个月；星火专属积分仅用于星火模型，通用积分可用于其他模型及收费工具，到账类型以客户端为准；标签含「到期自动扣费·限时福利」，留意续费。",
+      "note": "下载登录 AStudio 客户端，免费体验版每日登录领 100 积分、每笔有效 31 天；新用户另有限时赠送 1000 积分、有效 3 个月；星火专属积分仅用于星火模型，通用积分可用于其他模型及收费工具，到账类型以客户端为准；免费领取不会开通自动续费，另行购买连续包月或包年并授权后才会扣款。",
       "url": "https://agent.xfyun.cn/studio-guide/pricing",
       "endsAt": "",
       "usage": "app"
@@ -253,15 +253,6 @@
       "url": "https://imagefree.net/zh",
       "endsAt": "",
       "usage": "app"
-    },
-    {
-      "name": "Fortytwo",
-      "kind": "daily",
-      "reward": "免费调用 DeepSeek V4.1 Flash 1017：每账号每天最多 300 万未缓存输入、100 万输出 Token",
-      "note": "邮箱注册开通，创建 API Key 后选 deepseek/deepseek-v4.1-flash-1017:free；每分钟 10 次、每小时 250 次；零余额可用；输入输出会用于改进服务，勿提交个人或机密内容。",
-      "url": "https://docs.fortytwo.network/docs/limits",
-      "endsAt": "",
-      "usage": "api"
     },
     {
       "name": "TRAE 国内版",
@@ -685,15 +676,6 @@
       "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "endsAt": "2026-12-31",
       "usage": "api"
-    },
-    {
-      "name": "WorkBuddy Hy4 flash 限时免费",
-      "kind": "activity",
-      "reward": "WorkBuddy 内 Hy4 flash 限时免费（每天有免费额度）",
-      "note": "在 WorkBuddy 客户端的模型选择器选 Hy4 flash；订阅用户每日免费额度更高，额度和刷新时间以客户端显示为准；用完后继续使用消耗积分；仅电脑端。",
-      "url": "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ",
-      "endsAt": "2026-12-31",
-      "usage": "app"
     }
   ]
 }
