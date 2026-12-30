@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "source": "aihot.news/free-tokens（2026-12-29 抓取核对）+ 自核条目",
+  "updated": "2026-12-30",
+  "source": "aihot.news/free-tokens（2026-12-30 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -357,7 +357,7 @@
       "name": "CloudBase（微信小程序）",
       "kind": "newuser",
       "reward": "送 10 亿 Token + 10 万张生图",
-      "note": "需微信小程序账号、仅云开发内用；生文 hy4-flash、hy4、DeepSeek V4.1 Flash/1017，生图需手动切至 hy-image-v3.5-preview；2026-12-24 起仅小程序基础库、云函数/云托管、云开发控制台可抵扣赠额，其他来源改扣套餐额度；资源包自申请成功起 6 个月有效。",
+      "note": "需微信小程序账号、仅云开发内用；生文 hy4-flash、hy4、DeepSeek V4.1 Flash/1017，生图需手动切至 hy-image-v3.5-preview；单次输入不能超过 5 万 Token，超出会触发风控并暂停使用；仅小程序基础库、小程序调用的云函数或云托管、云开发控制台可抵扣赠额，其他来源改扣套餐额度；生文赠额用完后仅资源点套餐可抵扣，生图赠额用完后套餐不能抵扣；资源包自申请成功起 6 个月有效。",
       "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
       "endsAt": "2026-12-31",
       "usage": "app"
@@ -538,6 +538,15 @@
       "kind": "newuser",
       "reward": "首次开通：语言与多模态理解模型各送 100 万 Token",
       "note": "开通 TokenHub 后在模型广场或开通管理勾选领取（首次调用也可自动领）；每主账号每模型限领一次，仅抵同名默认推理服务；领取后 1 年有效。",
+      "url": "https://cloud.tencent.com/document/product/1823/130053",
+      "endsAt": "2026-12-31",
+      "usage": "api"
+    },
+    {
+      "name": "腾讯云 TokenHub 人像视频",
+      "kind": "newuser",
+      "reward": "新人领 50 积分生成人像视频（≈¥50）",
+      "note": "开通 TokenHub 后在模型广场点「新用户福利免费体验」、选择 YT-Video-HumanActor 领取，每主账号限领一次；生成 720p 视频每秒用 1 积分、1080p 每秒用 2 积分；免费额度用完后服务停止，已开启后付费的账号会继续计费；领取后 1 年有效。",
       "url": "https://cloud.tencent.com/document/product/1823/130053",
       "endsAt": "2026-12-31",
       "usage": "api"
