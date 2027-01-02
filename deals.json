@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "source": "aihot.news/free-tokens（2026-12-31 抓取核对）+ 自核条目",
+  "updated": "2027-01-02",
+  "source": "aihot.news/free-tokens（2027-01-02 抓取核对）+ 自核条目",
   "deals": [
     {
       "name": "魔搭社区 ModelScope",
@@ -42,18 +42,9 @@
       "name": "华为云码道",
       "kind": "signin",
       "reward": "每天签到领 50 积分",
-      "note": "个人体验版，需每日手动领，当日领取当日有效，产品内用。",
+      "note": "个人体验版，需每日手动领，当日领取当日有效，产品内用；活动已延至 2027 年 2 月 28 日。",
       "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-      "endsAt": "2026-12-31",
-      "usage": "app"
-    },
-    {
-      "name": "MobileClaw（中国移动云）",
-      "kind": "signin",
-      "reward": "每日登录领 100 万 Token",
-      "note": "仅电脑端、产品内用，呼和浩特资源池。",
-      "url": "https://ecloud.10086.cn/mobilecloud/act/2026-double11",
-      "endsAt": "2026-12-31",
+      "endsAt": "2027-02-28",
       "usage": "app"
     },
     {
@@ -327,15 +318,6 @@
       "usage": "api"
     },
     {
-      "name": "硅基流动（实名券）",
-      "kind": "newuser",
-      "reward": "实名认证送 ¥16 代金券",
-      "note": "API/批量推理/微调都能用，含 Pro 模型；老用户也能领，领取后 180 天有效。",
-      "url": "https://cloud.siliconflow.cn/",
-      "endsAt": "2026-12-31",
-      "usage": "api"
-    },
-    {
       "name": "DeepSeek 开放平台",
       "kind": "newuser",
       "reward": "新用户注册赠送一笔额度",
@@ -348,9 +330,18 @@
       "name": "CloudBase（微信小程序）",
       "kind": "newuser",
       "reward": "送 10 亿 Token + 10 万张生图",
-      "note": "需微信小程序账号、仅云开发内用；生文 hy4-flash、hy4、DeepSeek V4.1 Flash/1017，生图需手动切至 hy-image-v3.5-preview；单次输入不能超过 5 万 Token，超出会触发风控并暂停使用；仅小程序基础库、小程序调用的云函数或云托管、云开发控制台可抵扣赠额，其他来源改扣套餐额度；生文赠额用完后仅资源点套餐可抵扣，生图赠额用完后套餐不能抵扣；资源包自申请成功起 6 个月有效。",
+      "note": "小程序成长计划三期：需微信小程序账号、仅云开发内用；生文 hy4、hy4-flash、deepseek-v4.1-flash-1214，生图 hy-image-v3.5-preview；单次输入不能超过 5 万 Token，超出会暂停使用；仅小程序基础库、小程序调用的云函数或云托管、云开发控制台可抵扣赠额，其他来源改扣套餐额度；每账号只能参加一次成长计划，视频额度需另行单领（见下一条）；资源包自申请成功起 6 个月有效。",
       "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
-      "endsAt": "2026-12-31",
+      "endsAt": "2027-06-30",
+      "usage": "app"
+    },
+    {
+      "name": "CloudBase 视频额度（微信小程序）",
+      "kind": "newuser",
+      "reward": "成长计划三期可单领 14 亿视频 Token",
+      "note": "视频生成模型 pixverse-video-v7；参加成长计划三期后须在计划页面单独领取，领取生文和生图资源包时不会自动到账；每个小程序账号只能参加一次成长计划，前两期不含视频额度；仅云开发内使用。",
+      "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+      "endsAt": "2027-06-30",
       "usage": "app"
     },
     {
@@ -471,15 +462,6 @@
       "usage": "app"
     },
     {
-      "name": "腾讯云混元生 3D",
-      "kind": "newuser",
-      "reward": "新人领 100 或 500 积分（HY-3D-3.0/3.1/Express 等）",
-      "note": "首次开通后在模型广场新人免费体验入口选混元生 3D；Hy3D 3.6、Texture 3.6 和 Polygen 3.0 系列标示 500 积分，其余表列型号 100 积分；积分用于同名默认推理服务，领取后 1 年有效。",
-      "url": "https://cloud.tencent.com/document/product/1823/130053",
-      "endsAt": "2026-12-31",
-      "usage": "api"
-    },
-    {
       "name": "Hanzo AI",
       "kind": "newuser",
       "reward": "新用户送 $5 模型调用额度（≈¥33）",
@@ -516,24 +498,6 @@
       "usage": "api"
     },
     {
-      "name": "腾讯云 TokenHub",
-      "kind": "newuser",
-      "reward": "首次开通：语言与多模态理解模型各送 100 万 Token",
-      "note": "开通 TokenHub 后在模型广场或开通管理勾选领取（首次调用也可自动领）；每主账号每模型限领一次，仅抵同名默认推理服务；领取后 1 年有效。",
-      "url": "https://cloud.tencent.com/document/product/1823/130053",
-      "endsAt": "2026-12-31",
-      "usage": "api"
-    },
-    {
-      "name": "腾讯云 TokenHub 人像视频",
-      "kind": "newuser",
-      "reward": "新人领 50 积分生成人像视频（≈¥50）",
-      "note": "开通 TokenHub 后在模型广场点「新用户福利免费体验」、选择 YT-Video-HumanActor 领取，每主账号限领一次；生成 720p 视频每秒用 1 积分、1080p 每秒用 2 积分；免费额度用完后服务停止，已开启后付费的账号会继续计费；领取后 1 年有效。",
-      "url": "https://cloud.tencent.com/document/product/1823/130053",
-      "endsAt": "2026-12-31",
-      "usage": "api"
-    },
-    {
       "name": "Agenta",
       "kind": "newuser",
       "reward": "免费版注册赠 500 积分",
@@ -558,15 +522,6 @@
       "note": "注册优刻得并实名后从活动页领取，抵扣星图模型调用费；新客户每人限领、限兑一张，名额有限先到先得；具体可抵扣型号以星力卡适用范围为准。",
       "url": "https://www.ucloud.cn/site/active/astraflow-credit",
       "endsAt": "",
-      "usage": "api"
-    },
-    {
-      "name": "超算互联网",
-      "kind": "newuser",
-      "reward": "新用户免费领 1 亿 Token",
-      "note": "活动期首次注册用户下载登录客户端、在新人专享入口领取，每人一次、每日库存有限；到账后 30 天有效，首期默认 GLM-5.3-Flash、实际以到账为准；赠额用完后扣现金余额，请及时停止调用。",
-      "url": "https://www.scnet.cn/home/subject/double11/index.html",
-      "endsAt": "2026-12-31",
       "usage": "api"
     },
     {
@@ -609,7 +564,7 @@
       "name": "Agnes AI",
       "kind": "activity",
       "reward": "文本、图片与视频模型限免",
-      "note": "免费 API 密钥调用指定 Flash 型号；Pro 系列与普通 Video 2.5 收费。",
+      "note": "文本 Agnes 3.1 Flash、3.0 Flash，图片 Image 2.0/2.1/2.5 Flash，视频 Video 2.5 Flash，免费 API 密钥调用；Pro 系列与普通 Video 2.5 收费。",
       "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
       "endsAt": "",
       "usage": "api"
@@ -642,21 +597,12 @@
       "usage": "api"
     },
     {
-      "name": "ScaleDown",
-      "kind": "activity",
-      "reward": "12 月限免五款专用模型（Classify、Extract、Toolcall、Summarize、Compress）",
-      "note": "12 月自助注册创建 API Key 即可免费使用五款专用解码模型，无需绑卡；定价页另标注新账户赠送 5000 万 Token 起步额度，具体可用限额以控制台为准。",
-      "url": "https://docs.scaledown.ai/introduction",
-      "endsAt": "2026-12-31",
-      "usage": "api"
-    },
-    {
       "name": "七牛云 Conatus",
       "kind": "activity",
       "reward": "每天免费 1 亿 Token",
-      "note": "登录实名后在控制台建密钥调用 qiniu/conatus-free，符合风控账号每天 1 亿 Token 输入输出合计（含缓存输入），账号下所有密钥共享，北京时间零点重置、用完当天停；单笔充值超 100 元可提高额度。原定 12 月 31 日截止，aihot 12 月 30 日更新截止时间、卡面已无截止徽标，疑延期（新截止日未公布）。",
+      "note": "登录实名后在控制台建密钥调用 qiniu/conatus-free，符合风控账号每天 1 亿 Token 输入输出合计（含缓存输入），账号下所有密钥共享，北京时间零点重置、用完当天停；单笔充值超 100 元可提高额度。活动已延至 2027 年 1 月 31 日。",
       "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
-      "endsAt": "",
+      "endsAt": "2027-01-31",
       "usage": "api"
     }
   ]
